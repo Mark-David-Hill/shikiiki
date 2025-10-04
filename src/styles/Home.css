@@ -6,9 +6,37 @@
   align-items: center;
   justify-content: center;
   padding: 2rem;
+  gap: 2rem;
 }
 
 .home-container h1 {
   font-size: 2.5rem;
   color: #333;
+}
+
+.rectangles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 1rem;
+  width: 400px;
+  height: 400px;
+}
+
+.rectangle {
+  background-color: #f0f0f0;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.rectangle:hover {
+  background-color: #e0e0e0;
+  border-color: #bbb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
